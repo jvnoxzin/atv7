@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Fetch API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="index.html">Blog <span>Fetch API</span></a>
+    <p>Desafio 7 · Consumo de REST APIs</p>
+  </header>
+
+  <main>
+    <h1>Posts</h1>
+    <p class="subtitulo">Dados carregados com <code>fetch()</code> da API JSONPlaceholder.</p>
+    <div id="status" class="status" role="status">Carregando posts...</div>
+    <section id="lista-posts" class="grade"></section>
+  </main>
+
+  <script src="script.js"></script>
+  <script>iniciarListagem();</script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post | Blog Fetch API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="index.html">Blog <span>Fetch API</span></a>
+    <p>Desafio 7 · Consumo de REST APIs</p>
+  </header>
+
+  <main>
+    <a class="voltar" href="index.html">← Voltar para os posts</a>
+    <div id="status" class="status" role="status">Carregando post...</div>
+
+    <article id="post" class="post" hidden>
+      <h1 id="post-titulo"></h1>
+      <p id="post-corpo"></p>
+    </article>
+
+    <section id="area-comentarios" hidden>
+      <h2>Comentários <span id="contador" class="contador">0</span></h2>
+      <div id="lista-comentarios"></div>
+
+      <form id="form-comentario" class="formulario">
+        <h3>Deixe seu comentário</h3>
+        <label>Nome
+          <input id="campo-nome" name="name" type="text" required maxlength="80">
+        </label>
+        <label>E-mail
+          <input id="campo-email" name="email" type="email" required maxlength="120">
+        </label>
+        <label>Comentário
+          <textarea id="campo-texto" name="body" rows="4" required maxlength="500"></textarea>
+        </label>
+        <button id="botao-enviar" type="submit">Enviar comentário</button>
+        <p id="msg-form" class="msg-form" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <script>iniciarPost();</script>
+</body>
+</html>
